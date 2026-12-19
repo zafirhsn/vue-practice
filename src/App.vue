@@ -1,5 +1,5 @@
 <template>
-  <div id="app">
+  <div>
     <p>My counter is at: {{counter}}</p>
     <p>{{num}}</p>
     <button @click="numIncrease()" ref="numIncrease">Num increase</button>
@@ -57,11 +57,11 @@ export default {
   updated() {
     console.log("In updated()");
   },
-  beforeDestroy() {
-    console.log("In beforeDestroy()")
+  beforeUnmount() {
+    console.log("In beforeUnmount()")
   },
-  destroyed() {
-    console.log("in destroyed()")
+  unmounted() {
+    console.log("in unmounted()")
   }
 
 }
