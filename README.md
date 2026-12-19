@@ -1,6 +1,8 @@
 # vue-practice
 
 ## Project setup
+Needs Node 24 or later.
+
 ```
 npm install
 ```
@@ -21,4 +23,4 @@ npm run lint
 ```
 
 ### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+See [Vite Configuration Reference](https://vite.dev/config/).

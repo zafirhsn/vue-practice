@@ -1,12 +1,6 @@
-import Vue from 'vue'
+import { createApp } from 'vue'
 import App from './App.vue'
 
-Vue.config.productionTip = false
-
-let vm = new Vue({
-  render: h => h(App),
-})
-
-vm.$mount('#app')
+let vm = createApp(App).mount('#app')
 
 console.log(vm.$data);
